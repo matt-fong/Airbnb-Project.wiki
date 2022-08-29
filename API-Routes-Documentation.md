@@ -1,8 +1,6 @@
-# AirBnB Clone
+# Airdnd (Airbnb Clone)
 
 ## Database Schema Design
-
-![airbnb_dbdiagram](https://user-images.githubusercontent.com/103220965/187112592-12d4aa9c-241c-4854-ba33-07be50cc8720.png)
 
 ## API Documentation
 
