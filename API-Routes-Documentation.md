@@ -1,7 +1,5 @@
 # Airdnd (Airbnb Clone)
 
-## Database Schema Design
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
