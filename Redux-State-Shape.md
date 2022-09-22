@@ -1,1 +1,1 @@
-![Redux Store Shape](https://user-images.githubusercontent.com/103220965/187113951-48ca9df5-c864-4be1-86cf-63e88776e03f.PNG)
+![redux store](https://user-images.githubusercontent.com/103220965/191634404-f2a64659-ed7c-4e40-b9d7-50d07a8193ae.PNG)
